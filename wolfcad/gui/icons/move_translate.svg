@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Verschiebungsart „Verschieben“ (2026-11-26): nur die drei Achsenpfeile (Fusion: Verschieben X/Y/Z). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16 17V4M13 7L16 4L19 7" stroke="#5c9eff"/>
+<path d="M16 17L28 23M24.5 24L28 23L27 19.5" stroke="#f25252"/>
+<path d="M16 17L4 23M5 19.5L4 23L7.5 24" stroke="#66d96b"/>
+<circle cx="16" cy="17" r="2" fill="#d6dbe4" stroke="none"/>
+</svg>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Verschiebungsart „Punkt zu Position“ (2026-11-26): Startpunkt wandert auf eingetippte Koordinaten (x|y|z). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3" y="15" width="12" height="12" stroke="#d6dbe4" fill="#d6dbe4" fill-opacity="0.25"/>
+<circle cx="15" cy="15" r="2.5" fill="#f0c040" stroke="none"/>
+<path d="M17.5 12.5L23 7" stroke="#f0c040" stroke-dasharray="2.5 2.5"/>
+<path d="M21 3H29M25 3V11M21 11H29" stroke="#5c9eff"/>
+</svg>

@@ -1,0 +1,31 @@
+# Entwicklungsumgebung und Zwischenstände
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Nur lokal (nicht veröffentlichen):
+# – Entwicklungstagebuch mit privaten Angaben (Gerätenamen, Adressen, Pfade)
+ENTWICKLUNG.md
+# – der ganze .f3d-Import (seit 2026-12-01 nur lokal; WolfCAD läuft ohne ihn) samt seiner Tests
+wolfcad/f3d/
+tests/test_f3d_import.py
+tests/test_f3d_lokal.py
+tests/test_fusion_edges.py
+tests/test_fusion_faces.py
+tests/test_extrudes.py
+tests/test_sab.py
+tests/test_segment.py
+tests/test_sketches.py
+# – erzeugte Klassenzuordnung, falls sie je im Projektordner landet
+fusion_schema.json
+
+# Bauergebnisse
+# – Rust-Rechenkerne (Quelltext in native/, gebaut von native/build.sh bzw. den Paketskripten)
+native/target/
+wolfcad/native/*.so
+wolfcad/native/*.dll
+wolfcad/native/*.dylib
+*.AppImage
+build/
+dist/
